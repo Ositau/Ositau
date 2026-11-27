@@ -87,7 +87,7 @@ Every project below has public code and a step-by-step guide on my blog, so you 
 <!-- BLOG-POST-LIST:START -->
 - [Deploy to AKS with Argo CD, Helm and Terraform: one image, four environments, no secrets](https://ositauche.com/aks-argocd-helm-gitops-four-environments-terraform/)
 - [Build an AI incident assistant on Azure with Logic Apps, Azure OpenAI and Terraform](https://ositauche.com/ai-incident-assistant-azure-logic-apps-openai-terraform/)
-- [GitHub Actions can't sign in to Azure (AADSTS700213)? The OIDC subject format changed](https://ositauche.com/github-actions-azure-oidc-aadsts700213-subject-format/)
+- [GitHub Actions can’t sign in to Azure &lpar;AADSTS700213&rpar;? The OIDC subject format changed](https://ositauche.com/github-actions-azure-oidc-aadsts700213-subject-format/)
 - [Build an AI reviewer for Terraform pull requests with Azure OpenAI and GitHub Actions](https://ositauche.com/ai-terraform-plan-reviewer-azure-openai-github-actions/)
 - [Build it yourself: a secure Azure OpenAI policy assistant with Terraform and Azure DevOps, step by step](https://ositauche.com/build-secure-azure-openai-rag-app-terraform-azure-devops-guide/)
 - [Test your AI assistant before every release: a simple evaluation gate in Azure DevOps](https://ositauche.com/rag-evaluation-gate-azure-devops/)
