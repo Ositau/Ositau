@@ -7,7 +7,7 @@
   <a href="https://ositauche.com/"><img src="https://img.shields.io/badge/Blog-ositauche.com-0E7490?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog"></a>
 </p>
 
-I build AI and automation on Azure that is ready for production: least-privilege access, no secrets in code, everything in Terraform, and pipelines with tests and approvals before anything goes live.
+I build and run Azure platforms through code: Terraform landing zones, CI/CD in Azure DevOps and GitHub Actions, AKS with GitOps, and AI workloads on Azure OpenAI. Least-privilege access and no secrets in code, from the first commit.
 
 I have 7+ years of cloud and infrastructure engineering for UK financial services, property and non-profit organisations. I'm a Microsoft Certified Azure Solutions Architect Expert with an MSc in Computer Science with Artificial Intelligence.
 
@@ -50,14 +50,6 @@ Every project below has public code and a step-by-step guide on my blog, so you 
 
 ## Tech stack
 
-**Azure and AI**<br>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square" alt="Microsoft Azure">
-<img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=openai&logoColor=white" alt="Azure OpenAI">
-<img src="https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square" alt="Azure AI Search">
-<img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat-square" alt="Entra ID">
-<img src="https://img.shields.io/badge/Logic_Apps-0078D4?style=flat-square" alt="Logic Apps">
-<img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square" alt="Azure Monitor">
-
 **Infrastructure as code and CI/CD**<br>
 <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
 <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square" alt="Bicep">
@@ -69,6 +61,14 @@ Every project below has public code and a step-by-step guide on my blog, so you 
 <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm">
 <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+
+**Azure and AI**<br>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square" alt="Microsoft Azure">
+<img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=openai&logoColor=white" alt="Azure OpenAI">
+<img src="https://img.shields.io/badge/Azure_AI_Search-0078D4?style=flat-square" alt="Azure AI Search">
+<img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat-square" alt="Entra ID">
+<img src="https://img.shields.io/badge/Logic_Apps-0078D4?style=flat-square" alt="Logic Apps">
+<img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square" alt="Azure Monitor">
 
 **Automation and code**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
