@@ -78,9 +78,12 @@ Every project below has public code and a step-by-step guide on my blog, so you 
 
 ## Certifications
 
-- Microsoft Certified: Azure Solutions Architect Expert (AZ-305)
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- HashiCorp Certified: Terraform Associate (003)
+- [Microsoft Certified: Azure Solutions Architect Expert (AZ-305)](https://learn.microsoft.com/en-us/users/ositauche/credentials/8a2c618dc52c726e)
+- [Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/en-gb/users/ositauche/credentials/d18740baea7d0e89)
+- [HashiCorp Certified: Terraform Associate (003)](https://www.credly.com/badges/5038bf2d-418b-4891-8ded-f4b60bf5725e)
+- [Microsoft Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/users/ositauche/credentials/2a78ef6df4d76a2c)
+
+Each link opens the official verification page.
 
 ## Latest writing
 
