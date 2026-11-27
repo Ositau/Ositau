@@ -1,5 +1,5 @@
 <h1 align="center">Osita Uche</h1>
-<p align="center"><b>Azure AI &amp; Automation Engineer</b></p>
+<p align="center"><b>Azure Platform &amp; Devops Engineer</b></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ositauche/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
